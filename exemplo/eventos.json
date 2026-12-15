@@ -1,0 +1,8 @@
+[
+  {"t": 0,  "fatos": {"temperatura": 26, "umidade": 55, "chuva": false, "hora": 21, "movimento": false}},
+  {"t": 10, "fatos": {"temperatura": 29, "umidade": 38}},
+  {"t": 20, "fatos": {"temperatura": 33, "umidade": 35}},
+  {"t": 30, "fatos": {"temperatura": 30, "umidade": 50, "chuva": true, "hora": 22, "movimento": true}},
+  {"t": 40, "fatos": {"temperatura": 27, "chuva": false, "hora": 23, "movimento": false}},
+  {"t": 50, "fatos": {"temperatura": 29, "umidade": 30}}
+]

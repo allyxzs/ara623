@@ -1,0 +1,6 @@
+# Casa local — regras de exemplo (simulação, nada é acionado de verdade)
+SE temperatura > 28 E umidade < 40 ENTÃO ligar_ventilador; avisar("ar seco e quente")
+SE temperatura > 32 ENTÃO ligar_ar_condicionado
+SE chuva == true ENTÃO fechar_janela; recolher_roupa
+SE hora >= 22 OU hora < 6 ENTÃO modo_silencioso
+SE movimento == true E hora >= 22 ENTÃO acender_luz_corredor
