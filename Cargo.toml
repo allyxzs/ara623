@@ -1,0 +1,18 @@
+[package]
+name = "ara623"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 623 Regras Se-Então — automações em linguagem natural, locais e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara623"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara623"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
