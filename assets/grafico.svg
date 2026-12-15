@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="820" height="420" fill="#201a2e"/>
+<text x="36" y="44" font-family="monospace" font-size="24" fill="#f2ead8">ARA 623 — disparos por regra</text>
+<text x="36" y="70" font-family="monospace" font-size="14" fill="#b9aed6">dominós da demo · disparo na borda falso→verdadeiro</text>
+<rect x="80" y="130" width="96" height="220" rx="10" fill="#f2ead8"/>
+<line x1="80" y1="240" x2="176" y2="240" stroke="#201a2e" stroke-width="3"/>
+<text x="128" y="118" text-anchor="middle" font-family="monospace" font-size="22" fill="#201a2e">2</text>
+<text x="128" y="374" text-anchor="middle" font-family="monospace" font-size="11" fill="#f2ead8">regra 1</text>
+<text x="128" y="392" text-anchor="middle" font-family="monospace" font-size="10" fill="#b9aed6">ligar_ventilador</text>
+<rect x="216" y="240" width="96" height="110" rx="10" fill="#f2ead8"/>
+<line x1="216" y1="295" x2="312" y2="295" stroke="#201a2e" stroke-width="3"/>
+<text x="264" y="228" text-anchor="middle" font-family="monospace" font-size="22" fill="#201a2e">1</text>
+<text x="264" y="374" text-anchor="middle" font-family="monospace" font-size="11" fill="#f2ead8">regra 2</text>
+<text x="264" y="392" text-anchor="middle" font-family="monospace" font-size="10" fill="#b9aed6">ligar_ar_condicionado</text>
+<rect x="352" y="240" width="96" height="110" rx="10" fill="#f2ead8"/>
+<line x1="352" y1="295" x2="448" y2="295" stroke="#201a2e" stroke-width="3"/>
+<text x="400" y="228" text-anchor="middle" font-family="monospace" font-size="22" fill="#201a2e">1</text>
+<text x="400" y="374" text-anchor="middle" font-family="monospace" font-size="11" fill="#f2ead8">regra 3</text>
+<text x="400" y="392" text-anchor="middle" font-family="monospace" font-size="10" fill="#b9aed6">fechar_janela</text>
+<rect x="488" y="240" width="96" height="110" rx="10" fill="#f2ead8"/>
+<line x1="488" y1="295" x2="584" y2="295" stroke="#201a2e" stroke-width="3"/>
+<text x="536" y="228" text-anchor="middle" font-family="monospace" font-size="22" fill="#201a2e">1</text>
+<text x="536" y="374" text-anchor="middle" font-family="monospace" font-size="11" fill="#f2ead8">regra 4</text>
+<text x="536" y="392" text-anchor="middle" font-family="monospace" font-size="10" fill="#b9aed6">modo_silencioso</text>
+<rect x="624" y="240" width="96" height="110" rx="10" fill="#f2ead8"/>
+<line x1="624" y1="295" x2="720" y2="295" stroke="#201a2e" stroke-width="3"/>
+<text x="672" y="228" text-anchor="middle" font-family="monospace" font-size="22" fill="#201a2e">1</text>
+<text x="672" y="374" text-anchor="middle" font-family="monospace" font-size="11" fill="#f2ead8">regra 5</text>
+<text x="672" y="392" text-anchor="middle" font-family="monospace" font-size="10" fill="#b9aed6">acender_luz_corredor</text>
+<line x1="50" y1="350" x2="790" y2="350" stroke="#f2ead8" stroke-width="3"/>
+</svg>
